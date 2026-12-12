@@ -31,7 +31,10 @@ Aggiornalo ad ogni sessione. Prima di scrivere, confrontalo con le cartelle clie
 - Cartelle clienti: da confrontare con le cartelle sul computer (cartella "claud AI"). Non ho accesso a quelle cartelle da qui: va fatto in una sessione sul computer.
 - Il nome del cliente va scritto accanto a ogni cosa della lista, quando ci sono clienti veri.
 
+## Strumenti (decisi 2026-12-12)
+- Programmazione di post, Reel e caroselli: Meta Business Suite, gratuito, collegato al profilo Instagram. Si accede con il tuo account.
+- Storie con sondaggio, domande o reazioni: si pubblicano a mano dall'app Instagram dopo le 18:00 o nel weekend, perché gli adesivi interattivi non si programmano.
+
 ## Da decidere
-- Strumento per programmare le pubblicazioni (Meta Business Suite o altro).
 - Testi di esempio dell'utente per lo stile (3-5).
 - Accesso a Canva (/mcp).
